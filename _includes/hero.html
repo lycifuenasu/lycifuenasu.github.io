@@ -1,0 +1,20 @@
+<section class="hero">
+  <div class="wrap hero__inner">
+    <div class="hero__text">
+      <p class="label">About</p>
+      <h1 class="hero__title">{{ page.lede }}</h1>
+      {% if page.standfirst %}<p class="hero__standfirst">{{ page.standfirst }}</p>{% endif %}
+      {% if page.topics %}
+      <ul class="pills">
+        {% for topic in page.topics %}
+        <li class="pill{% if forloop.first %} pill--solid{% endif %}">{{ topic }}</li>
+        {% endfor %}
+      </ul>
+      {% endif %}
+    </div>
+    <figure class="hero__art">
+      <img src="{{ '/assets/img/scroll.svg' | relative_url }}" alt="" width="354" height="268">
+      <figcaption>A kagome lattice rolling into a nanoscroll</figcaption>
+    </figure>
+  </div>
+</section>

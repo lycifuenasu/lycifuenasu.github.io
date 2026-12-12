@@ -1,17 +1,6 @@
 ---
 layout: default
 ---
-<p class="label">About</p>
-<h1 class="lede">{{ page.lede }}</h1>
-
-{% if page.topics %}
-<ul class="pills">
-  {% for topic in page.topics %}
-  <li class="pill{% if forloop.first %} pill--solid{% endif %}">{{ topic }}</li>
-  {% endfor %}
-</ul>
-{% endif %}
-
 <section class="block">
   <h2 class="label">Bio</h2>
   <div class="prose">
@@ -43,3 +32,29 @@ layout: default
   </ul>
   <p class="more"><a href="{{ '/journalism/' | relative_url }}">All journalism</a></p>
 </section>
+
+{% if page.beyond %}
+<section class="block block--plain">
+  <h2 class="label">Beyond the lab</h2>
+  <ul class="facts">
+    {% for fact in page.beyond %}
+    <li class="fact">
+      <h3 class="fact__title">{{ fact.title }}</h3>
+      <p class="fact__text">{{ fact.text }}</p>
+    </li>
+    {% endfor %}
+  </ul>
+  {% if site.data.photos.size > 0 %}
+  <ul class="photos">
+    {% for photo in site.data.photos %}
+    <li>
+      <figure>
+        <img src="{{ photo.file | relative_url }}" alt="{{ photo.alt }}" loading="lazy">
+        {% if photo.caption %}<figcaption>{{ photo.caption }}</figcaption>{% endif %}
+      </figure>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+{% endif %}

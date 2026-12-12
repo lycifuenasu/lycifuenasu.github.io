@@ -27,6 +27,8 @@
     </div>
   </header>
 
+  {% if page.hero %}{% include hero.html %}{% endif %}
+
   <div class="wrap layout">
     {% include sidebar.html %}
     <main id="main" class="main">

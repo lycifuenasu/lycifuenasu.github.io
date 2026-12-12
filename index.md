@@ -1,27 +1,38 @@
 ---
 layout: home
 permalink: /
-lede: >-
-  I use first-principles calculations to study magnetic and superconducting
-  materials, and I report on science for The State Press.
+hero: true
+lede: I'm a physicist who also reports the news.
+standfirst: >-
+  I simulate magnetic and superconducting materials from first principles at
+  Arizona State University, and I cover science for The State Press.
 topics:
   - Computational condensed matter physics
   - Density functional theory
   - Science journalism
+beyond:
+  - title: Analog photography
+    text: Away from the screen, I shoot on film.
+  - title: Manim
+    text: I animate math and physics with Manim, the open-source animation library.
+  - title: Three languages
+    text: English and Spanish natively, German fluently.
 ---
 
-I'm a physics Ph.D. student at Arizona State University in the Singh Group,
-where I study strain-gradient effects in Mn<sub>3</sub>Sn nanoscrolls using
-density functional theory.
+I'm an interdisciplinary person. My work sits between physics, mathematics and
+journalism, and this site keeps all three in one place.
 
-Before starting the Ph.D. in 2026, I earned bachelor's degrees in physics and
-mathematics at ASU. As an undergraduate I worked in the Botana Group on the
-electronic structure of layered nickelates and palladates, which are candidate
-high-temperature superconductors, and at ASU's Compact X-ray Free Electron
-Laser (CXFEL) Labs on laser alignment and beam stabilization. I spent the
-summer of 2025 at Forschungszentrum Jülich in Germany, studying hydrogen
-embrittlement in nickel-based compounds.
+For my Ph.D. in the Singh Group at Arizona State University, I use density
+functional theory to study strain-gradient effects in Mn<sub>3</sub>Sn
+nanoscrolls: sheets of a magnetic material rolled up at the nanoscale.
+
+I came to it from both theory and hardware. As an ASU undergraduate I earned
+degrees in physics and mathematics, computed the electronic structure of
+nickelate and palladate superconductor candidates in the Botana Group, and
+aligned femtosecond lasers at the Compact X-ray Free Electron Laser (CXFEL)
+Labs. I spent the summer of 2025 at Forschungszentrum Jülich in Germany,
+modeling hydrogen embrittlement in nickel-based compounds.
 
 I'm also a science and technology reporter for The State Press, ASU's
-student-run news organization, where I write science explainers and interview
-faculty researchers about their work.
+student-run news organization, where I write explainers and interview the
+researchers behind the work.

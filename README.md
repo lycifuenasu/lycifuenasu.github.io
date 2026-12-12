@@ -24,6 +24,8 @@ in `_config.yml`.
 | ------------------------------ | -------------------------------------------- |
 | Name, tagline, sidebar links   | `_config.yml`                                |
 | Bio and headline on About      | `index.md`                                   |
+| "Beyond the lab" items         | `index.md` (the `beyond:` list at the top)   |
+| Film photos on About           | `_data/photos.yml` + `assets/img/photos/`    |
 | Journalism clips               | `_data/journalism.yml` (copy a block)        |
 | Intro text on Journalism       | `journalism.md`                              |
 | CV content                     | `_data/cv.yml`                               |
