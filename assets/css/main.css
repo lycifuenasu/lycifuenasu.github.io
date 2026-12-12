@@ -124,25 +124,14 @@ sub { font-size: 0.72em; line-height: 0; }
 }
 .skip:focus { left: 0.5rem; }
 
-/* Small uppercase mono label with a dot */
+/* Small uppercase mono label */
 .label {
-  display: flex;
-  align-items: center;
-  gap: 0.7em;
   font-family: var(--mono);
   font-size: 0.76rem;
   font-weight: 400;
   letter-spacing: 0.05em;
   line-height: 1.35;
   text-transform: uppercase;
-}
-.label::before {
-  content: "";
-  flex: none;
-  width: 0.5em;
-  height: 0.5em;
-  border-radius: 50%;
-  background: var(--accent);
 }
 
 /* ------------------------------------------------------------------

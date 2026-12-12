@@ -2,10 +2,10 @@
 layout: home
 permalink: /
 hero: true
-lede: I'm a physicist who also reports the news.
+lede: Physics, mathematics and journalism.
 standfirst: >-
-  I simulate magnetic and superconducting materials from first principles at
-  Arizona State University, and I cover science for The State Press.
+  I study magnetic and superconducting materials with first-principles
+  calculations, and I report on science for The State Press.
 topics:
   - Computational condensed matter physics
   - Density functional theory
@@ -19,8 +19,8 @@ beyond:
     text: English and Spanish natively, German fluently.
 ---
 
-I'm an interdisciplinary person. My work sits between physics, mathematics and
-journalism, and this site keeps all three in one place.
+I'm an interdisciplinary person, and this site keeps my research and my
+reporting in one place.
 
 For my Ph.D. in the Singh Group at Arizona State University, I use density
 functional theory to study strain-gradient effects in Mn<sub>3</sub>Sn
