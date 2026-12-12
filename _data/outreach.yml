@@ -1,0 +1,30 @@
+# The Outreach page is generated from this file.
+# Each entry: title / org / date / detail / bullets (all but title optional).
+
+sections:
+  - title: Student organizations
+    entries:
+      - title: Officer
+        org: Graduate Physics Society (GPS), Arizona State University
+        date: Present
+      - title: President
+        org: Society of Physics Students (SPS), Arizona State University chapter
+        date: Former
+
+  - title: Mentoring
+    entries:
+      - title: Mentor
+        org: Sundial Mentorship Program, Arizona State University
+        date: Aug 2026 – Present
+        detail: Mentor a first-year physics undergraduate on research preparation and career planning
+
+  - title: Demonstrations
+    entries:
+      - title: Schlieren Imaging Demonstration
+        org: In collaboration with Edmund Optics
+        date: 2025 – Present
+        detail: Building and refining a schlieren imaging setup for teaching and outreach, and writing the accompanying lab manual
+      - title: Public Physics Demonstrations
+        org: Tempe, AZ
+        date: Oct 2024 – Nov 2025
+        detail: Presented physics demonstrations to the general public at ASU Homecoming (Nov 2025), Earth and Space Open House (Oct 2025 with the Society of Physics Students; Feb 2025 with the Association of Women in Physics), and ASU Open Door (Oct 2024)

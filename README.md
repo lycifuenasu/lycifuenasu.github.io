@@ -1,6 +1,6 @@
 # Personal website
 
-Jekyll site for GitHub Pages. Three tabs: About, Journalism, CV.
+Jekyll site for GitHub Pages. Four tabs: About, Journalism, Outreach, CV.
 GitHub builds it automatically on every commit; nothing to install.
 
 ## Publish
@@ -28,6 +28,7 @@ in `_config.yml`.
 | Film photos on About           | `_data/photos.yml` + `assets/img/photos/`    |
 | Journalism clips               | `_data/journalism.yml` (copy a block)        |
 | Intro text on Journalism       | `journalism.md`                              |
+| Outreach entries               | `_data/outreach.yml`                         |
 | CV content                     | `_data/cv.yml`                               |
 | Tabs in the top bar            | `_data/navigation.yml`                       |
 | Colors, spacing, type sizes    | `assets/css/main.css` (variables at the top) |
