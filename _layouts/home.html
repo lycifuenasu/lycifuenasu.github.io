@@ -19,17 +19,6 @@ layout: default
   </div>
 </section>
 
-<section class="block">
-  <h2 class="label">Recent writing</h2>
-  <ul class="clips">
-    {% assign clips = site.data.journalism | sort: "date" | reverse %}
-    {% for clip in clips limit: 3 %}
-    {% include clip.html %}
-    {% endfor %}
-  </ul>
-  <p class="more"><a href="{{ '/journalism/' | relative_url }}">All journalism</a></p>
-</section>
-
 {% for section in site.data.cv.sections %}
 {% if section.type == "publications" %}
 <section class="block">
@@ -43,3 +32,14 @@ layout: default
 </section>
 {% endif %}
 {% endfor %}
+
+<section class="block">
+  <h2 class="label">Recent writing</h2>
+  <ul class="clips">
+    {% assign clips = site.data.journalism | sort: "date" | reverse %}
+    {% for clip in clips limit: 3 %}
+    {% include clip.html %}
+    {% endfor %}
+  </ul>
+  <p class="more"><a href="{{ '/journalism/' | relative_url }}">All journalism</a></p>
+</section>
