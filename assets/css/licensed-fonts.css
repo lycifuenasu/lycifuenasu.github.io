@@ -1,0 +1,49 @@
+/* Loaded only when licensed_fonts: true in _config.yml.
+   Put your licensed webfont files in assets/fonts/licensed/ using the
+   file names below (or edit the names here to match your files). */
+
+@font-face {
+  font-family: "Founders Grotesk";
+  src: url("../fonts/licensed/founders-grotesk-regular.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Founders Grotesk";
+  src: url("../fonts/licensed/founders-grotesk-regular-italic.woff2") format("woff2");
+  font-weight: 400; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Founders Grotesk";
+  src: url("../fonts/licensed/founders-grotesk-medium.woff2") format("woff2");
+  font-weight: 500; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Founders Grotesk";
+  src: url("../fonts/licensed/founders-grotesk-semibold.woff2") format("woff2");
+  font-weight: 600; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Founders Grotesk Mono";
+  src: url("../fonts/licensed/founders-grotesk-mono-regular.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Tiempos Headline";
+  src: url("../fonts/licensed/tiempos-headline-light.woff2") format("woff2");
+  font-weight: 300; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Tiempos Text";
+  src: url("../fonts/licensed/tiempos-text-regular.woff2") format("woff2");
+  font-weight: 400; font-style: normal; font-display: swap;
+}
+@font-face {
+  font-family: "Tiempos Text";
+  src: url("../fonts/licensed/tiempos-text-regular-italic.woff2") format("woff2");
+  font-weight: 400; font-style: italic; font-display: swap;
+}
+@font-face {
+  font-family: "Tiempos Text";
+  src: url("../fonts/licensed/tiempos-text-semibold.woff2") format("woff2");
+  font-weight: 600; font-style: normal; font-display: swap;
+}

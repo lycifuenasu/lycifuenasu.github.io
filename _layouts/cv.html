@@ -1,0 +1,58 @@
+---
+layout: default
+---
+<p class="label">Curriculum vitae</p>
+<div class="cv-head">
+  <h1 class="page-title">{{ site.author.name }}</h1>
+  <p class="cv-head__meta">
+    Last updated {{ site.data.cv.updated | date: "%B %-d, %Y" }}
+    {% if site.cv_pdf and site.cv_pdf != "" %} · <a href="{{ site.cv_pdf | relative_url }}">Download PDF</a>{% endif %}
+  </p>
+</div>
+
+{{ content }}
+
+{% for section in site.data.cv.sections %}
+<section class="cv-section">
+  <h2 class="label">{{ section.title }}</h2>
+
+  {% if section.type == "publications" %}
+  <ol class="pubs">
+    {% for pub in section.entries %}
+    {% include pub.html %}
+    {% endfor %}
+  </ol>
+
+  {% elsif section.type == "skills" %}
+  <dl class="skills">
+    {% for skill in section.entries %}
+    <div class="skills__row">
+      <dt>{{ skill.label }}</dt>
+      <dd>{{ skill.value }}</dd>
+    </div>
+    {% endfor %}
+  </dl>
+
+  {% else %}
+  <ul class="entries">
+    {% for entry in section.entries %}
+    <li class="entry">
+      <p class="entry__date">{{ entry.date }}</p>
+      <div class="entry__body">
+        <h3 class="entry__title">{{ entry.title }}</h3>
+        {% if entry.org %}<p class="entry__org">{{ entry.org }}</p>{% endif %}
+        {% if entry.detail %}<p class="entry__detail">{{ entry.detail }}</p>{% endif %}
+        {% if entry.bullets %}
+        <ul class="entry__bullets">
+          {% for bullet in entry.bullets %}
+          <li>{{ bullet }}</li>
+          {% endfor %}
+        </ul>
+        {% endif %}
+      </div>
+    </li>
+    {% endfor %}
+  </ul>
+  {% endif %}
+</section>
+{% endfor %}

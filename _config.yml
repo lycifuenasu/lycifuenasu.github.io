@@ -1,0 +1,51 @@
+# ---------------------------------------------------------------
+# Site settings. Edit this file, commit, and GitHub rebuilds the site.
+# ---------------------------------------------------------------
+
+title: Lidia Cifuentes Santander
+description: >-
+  Physics Ph.D. student at Arizona State University and science reporter
+  for The State Press.
+
+# If the repository is named USERNAME.github.io, leave baseurl empty.
+# If it has any other name (e.g. "website"), set baseurl to "/website".
+url: "https://lycifuenasu.github.io"
+baseurl: ""
+
+author:
+  name: Lidia Cifuentes Santander
+  initials: LCS
+  # Add a square photo at assets/img/profile.jpg, then set:
+  #   avatar: /assets/img/profile.jpg
+  avatar: ""
+  tagline: >-
+    Physics Ph.D. student at Arizona State University and science reporter
+    for The State Press.
+  location: Tempe, AZ
+  email: lycifuen@asu.edu
+  links:
+    - label: Google Scholar
+      url: https://scholar.google.com/citations?user=Er6rTLQAAAAJ
+    - label: LinkedIn
+      url: https://www.linkedin.com/in/lidia-cifuentes/
+    - label: The State Press
+      url: https://www.statepress.com/staff/lidia_cifuentes_santander
+    # - label: GitHub
+    #   url: https://github.com/USERNAME
+    # - label: ORCID
+    #   url: https://orcid.org/0000-0000-0000-0000
+
+# To offer a PDF download on the CV page, add the file at files/cv.pdf
+# and set:  cv_pdf: /files/cv.pdf
+cv_pdf: ""
+
+# Founders Grotesk and Tiempos are commercial typefaces. Set this to true
+# only after adding licensed font files (see README, "Fonts").
+licensed_fonts: false
+
+markdown: kramdown
+exclude:
+  - README.md
+  - Gemfile
+  - Gemfile.lock
+  - vendor

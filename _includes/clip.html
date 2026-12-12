@@ -1,0 +1,8 @@
+<li class="clip">
+  <p class="clip__date">{{ clip.date | date: "%b %-d, %Y" }}</p>
+  <div>
+    <h3 class="clip__title"><a href="{{ clip.url }}" rel="noopener">{{ clip.title }}</a></h3>
+    {% if clip.summary %}<p class="clip__summary">{{ clip.summary }}</p>{% endif %}
+    <p class="clip__meta">{{ clip.outlet }}{% if clip.section %} · {{ clip.section }}{% endif %}{% if clip.with %} · with {{ clip.with }}{% endif %}</p>
+  </div>
+</li>

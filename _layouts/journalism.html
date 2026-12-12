@@ -1,0 +1,16 @@
+---
+layout: default
+---
+<p class="label">Journalism</p>
+<h1 class="page-title">{{ page.heading | default: page.title }}</h1>
+
+<div class="prose prose--intro">
+  {{ content }}
+</div>
+
+<ul class="clips clips--full">
+  {% assign clips = site.data.journalism | sort: "date" | reverse %}
+  {% for clip in clips %}
+  {% include clip.html %}
+  {% endfor %}
+</ul>

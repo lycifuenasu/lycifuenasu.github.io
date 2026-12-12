@@ -1,0 +1,38 @@
+# One entry per published piece. Order does not matter; the site sorts by date.
+# To add a clip, copy a block and edit it:
+#
+# - title: "Headline exactly as published"
+#   url: https://...
+#   date: 2027-01-31          # YYYY-MM-DD
+#   outlet: The State Press
+#   section: Science & Tech
+#   with: Co-author Name       # optional
+#   summary: One sentence, in your own words.
+
+- title: "ASU researchers explain 2026 Nobel Prizes in the scientific fields"
+  url: https://www.statepress.com/article/2026/10/scitech-2026-science-nobel-prizes
+  date: 2026-10-12
+  outlet: The State Press
+  section: Science & Tech
+  summary: >-
+    ASU faculty unpack the discoveries behind the 2026 Nobel Prizes in
+    physics, chemistry and medicine.
+
+- title: "ASU launches first-of-its-kind Phoenix Dust Storm Scale to classify haboobs"
+  url: https://www.statepress.com/article/2026/09/asu-dust-storm-scale
+  date: 2026-09-29
+  outlet: The State Press
+  section: Science & Tech
+  with: Lexi Janusee
+  summary: >-
+    A new ASU scale weighs several factors at once to rate each haboob
+    within a day of the storm.
+
+- title: "ASU students lead clean water initiative in Kenya"
+  url: https://www.statepress.com/article/2026/09/scitech-clean-water-in-kenya
+  date: 2026-09-15
+  outlet: The State Press
+  section: Science & Tech
+  summary: >-
+    Engineers Without Borders at ASU drilled a 600-foot well that gives
+    500 students in rural Kenya access to clean water.

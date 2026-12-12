@@ -1,0 +1,161 @@
+# The CV page is generated from this file.
+# Section types:
+#   entries       title / org / date / detail / bullets   (all but title optional)
+#   publications  authors / title / venue / url / note
+#   skills        label / value
+# HTML is allowed in any text field (e.g. <sub>, <strong>).
+
+updated: 2026-11-15
+
+sections:
+  - title: Education
+    type: entries
+    entries:
+      - title: Ph.D. in Physics
+        org: Arizona State University, Tempe, AZ
+        date: Aug 2026 – Present
+      - title: B.S. in Physics and B.S. in Mathematics
+        org: Arizona State University, Tempe, AZ
+        date: May 2026
+        detail: >-
+          Coursework: Materials Physics I–II, Quantum Theory of Solids I–II,
+          Quantum Mechanics I–III, Classical Mechanics I–II, Mathematical
+          Methods I–II, Topology, Linear Algebra, Abstract Algebra, Real
+          Analysis, Complex Analysis
+
+  - title: Research experience
+    type: entries
+    entries:
+      - title: Graduate Researcher
+        org: "Singh Group (Advisor: Arunima K. Singh), Department of Physics, Arizona State University"
+        date: Aug 2026 – Present
+        bullets:
+          - Investigating strain-gradient effects in Mn<sub>3</sub>Sn nanoscrolls from first principles using DFT (VASP)
+      - title: Undergraduate Research Aide
+        org: "Botana Group (Advisor: Antia S. Botana), Department of Physics, Arizona State University"
+        date: Nov 2023 – Aug 2026
+        bullets:
+          - Investigated the electronic structure of candidate high-T<sub>c</sub> superconductors using density functional theory (DFT), evaluating their similarity to cuprates
+          - "Performed structural relaxations and electronic structure calculations with VASP on the Sol supercomputer for three material families: infinite-layer nickelates, Ruddlesden–Popper palladates (R<sub>n+1</sub>Pd<sub>n</sub>O<sub>3n+1</sub>), and square-planar palladates (R<sub>n+1</sub>Pd<sub>n</sub>O<sub>2n+2</sub>)"
+          - Computed and visualized band structures, densities of states, and Fermi surfaces in MATLAB
+          - Co-authored two manuscripts on layered palladates (see Publications)
+      - title: Undergraduate Research Aide
+        org: Compact X-ray Free Electron Laser (CXFEL) Labs, Arizona State University
+        date: May 2024 – Aug 2026
+        bullets:
+          - Aligned and calibrated high-power femtosecond laser systems and diagnostics for the Compact X-ray Light Source (CXLS)
+          - Designed and implemented a PID feedback loop in MATLAB and EPICS to correct angular misalignment and drift of a high-power pulsed laser, improving beam pointing stability over several meters of propagation
+          - Developed MATLAB and Python tools to analyze laser intensity profiles, nonlinear effects, and long-term optical damage mechanisms
+          - Calculated fluence and B-integral for non-Gaussian beams to characterize nonlinear optical effects
+          - Co-authored a preprint on nonlinear photoemission in X-band photoinjectors (see Publications)
+      - title: Research Intern
+        org: Institute for Advanced Simulation (IAS-9), Forschungszentrum Jülich, Germany
+        date: Jun 2025 – Aug 2025
+        bullets:
+          - Investigated hydrogen embrittlement mechanisms in nickel-based compounds using DFT
+          - Calculated formation energies and charge-density distributions of hydrogen impurities at multiple grain-boundary configurations with VASP
+
+  - title: Publications
+    type: publications
+    entries:
+      - authors: "S. Sharma, A. K. Gavrilov, <strong>L. C. Santander</strong>, and A. S. Botana"
+        title: "Electronic structure of higher-order Ruddlesden–Popper palladates"
+        venue: submitted (2026)
+      - authors: "C. Timms, L. Malin, K. Eckrosh, S. E. Tilton, <strong>L. C. Santander</strong>, H. S. Lee, R. Jaswal, et al."
+        title: "Nonlinear Photoemission for Bright Beams in X-Band Photoinjectors"
+        venue: "arXiv:2609.04571 (2026)"
+        url: https://arxiv.org/abs/2609.04571
+      - authors: "A. K. Gavrilov, <strong>L. C. Santander</strong>, and A. S. Botana"
+        title: "Electronic structure of higher-order layered palladates: La<sub>n+1</sub>Pd<sub>n</sub>O<sub>2n+2</sub> (n = 4–7)"
+        venue: "arXiv:2603.27456 (2026)"
+        url: https://arxiv.org/abs/2603.27456
+        note: submitted
+
+  - title: Presentations
+    type: entries
+    entries:
+      - title: "“Electronic Structure of Square-Planar Palladates” (poster)"
+        org: ASU Physics Symposium, Tempe, AZ
+        date: Apr 2025
+      - title: "“Electronic Structure of Ruddlesden–Popper Palladates from First-Principles Calculations” (poster)"
+        org: APS Global Physics Summit, Anaheim, CA
+        date: Mar 2025
+      - title: "“Electronic Structure of Ruddlesden–Popper Palladates” (poster)"
+        org: APS Conference for Undergraduate Women in Physics (CUWiP)
+        date: Jan 2025
+      - title: "“Electronic Structure of Square-Planar Palladates” (poster)"
+        org: APS Four Corners Section Meeting, Flagstaff, AZ
+        date: Oct 2024
+      - title: "“Electronic Structure of Infinite-Layer Nickelates” (poster)"
+        org: ASU Physics Symposium, Tempe, AZ
+        date: Mar 2024
+
+  - title: Presentations as contributing author
+    type: entries
+    entries:
+      - title: "“Electronic Structure of Square-Planar Palladates” (talk)"
+        org: APS Global Physics Summit
+        date: Mar 2026
+        detail: "S. Gavrilov, <strong>L. Cifuentes Santander</strong>, and A. S. Botana"
+      - title: "“Intercalated transition metal dichalcogenides as platform for altermagnetism: a first principles study” (talk)"
+        org: APS Global Physics Summit
+        date: Mar 2026
+        detail: "E. Day-Roberts, H. Wu, <strong>L. Cifuentes Santander</strong>, O. Erten, and A. S. Botana; presented by E. Day-Roberts"
+
+  - title: Honors and awards
+    type: entries
+    entries:
+      - title: Physics Research Award
+        org: Department of Physics, Arizona State University
+        date: May 2025
+        detail: Best undergraduate speaker, for a presentation on the electronic structure of square-planar palladates
+      - title: Richard G. Stoner Memorial Scholarship
+        org: Arizona State University
+        date: May 2025
+        detail: Awarded to a promising physics student who has expressed a desire to teach
+
+  - title: Teaching
+    type: entries
+    entries:
+      - title: Graduate Teaching Assistant
+        org: ASU Department of Physics
+        date: Fall 2026 – Present
+        detail: PHY 241 (University Physics III), PHY 132 (University Physics Laboratory II)
+      - title: Undergraduate Teaching Assistant
+        org: ASU Department of Physics
+        date: Fall 2023 – Spring 2026
+        detail: PHY 121 (Mechanics), PHY 151 (Electricity and Magnetism), PHY 252 (Modern Physics)
+        bullets:
+          - Held office hours and helped run in-class laboratory sessions for sections of ~35 students
+
+  - title: Outreach and science communication
+    type: entries
+    entries:
+      - title: Science and Technology Reporter
+        org: The State Press, Arizona State University
+        date: Aug 2026 – Present
+        detail: Write science explainers for ASU’s student-run news organization, interviewing faculty researchers
+      - title: Mentor
+        org: Sundial Mentorship Program, Arizona State University
+        date: Aug 2026 – Present
+        detail: Mentor a first-year physics undergraduate on research preparation and career planning
+      - title: Schlieren Imaging Demonstration
+        org: In collaboration with Edmund Optics
+        date: 2025 – Present
+        detail: Building and refining a schlieren imaging setup for teaching and outreach, and writing the accompanying lab manual
+      - title: Public Physics Demonstrations
+        org: Tempe, AZ
+        date: Oct 2024 – Nov 2025
+        detail: Presented physics demonstrations to the general public at ASU Homecoming (Nov 2025), Earth and Space Open House (Oct 2025 with the Society of Physics Students; Feb 2025 with the Association of Women in Physics), and ASU Open Door (Oct 2024)
+
+  - title: Skills and memberships
+    type: skills
+    entries:
+      - label: Electronic structure
+        value: VASP, WIEN2k, VESTA
+      - label: Programming and computing
+        value: Python, MATLAB, Mathematica, Bash, Linux, high-performance computing (Slurm), EPICS
+      - label: Languages
+        value: English (native), Spanish (native), German (fluent)
+      - label: Memberships
+        value: American Physical Society (APS), Sigma Pi Sigma (ΣΠΣ), Society of Physics Students (SPS)

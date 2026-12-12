@@ -1,0 +1,45 @@
+---
+layout: default
+---
+<p class="label">About</p>
+<h1 class="lede">{{ page.lede }}</h1>
+
+{% if page.topics %}
+<ul class="pills">
+  {% for topic in page.topics %}
+  <li class="pill{% if forloop.first %} pill--solid{% endif %}">{{ topic }}</li>
+  {% endfor %}
+</ul>
+{% endif %}
+
+<section class="block">
+  <h2 class="label">Bio</h2>
+  <div class="prose">
+    {{ content }}
+  </div>
+</section>
+
+<section class="block">
+  <h2 class="label">Recent writing</h2>
+  <ul class="clips">
+    {% assign clips = site.data.journalism | sort: "date" | reverse %}
+    {% for clip in clips limit: 3 %}
+    {% include clip.html %}
+    {% endfor %}
+  </ul>
+  <p class="more"><a href="{{ '/journalism/' | relative_url }}">All journalism</a></p>
+</section>
+
+{% for section in site.data.cv.sections %}
+{% if section.type == "publications" %}
+<section class="block">
+  <h2 class="label">Publications</h2>
+  <ol class="pubs">
+    {% for pub in section.entries %}
+    {% include pub.html %}
+    {% endfor %}
+  </ol>
+  <p class="more"><a href="{{ '/cv/' | relative_url }}">Full CV</a></p>
+</section>
+{% endif %}
+{% endfor %}
