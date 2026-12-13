@@ -19,8 +19,8 @@ beyond:
     text: English and Spanish natively, German fluently.
 ---
 
-I'm an interdisciplinary person, and this site keeps my research and my
-reporting in one place.
+My work lives where disciplines meet. This site gathers both sides of it: the
+physics I study and the science stories I tell.
 
 For my Ph.D. in the Singh Group at Arizona State University, I use density
 functional theory to study strain-gradient effects in Mn<sub>3</sub>Sn
